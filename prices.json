@@ -1,0 +1,15 @@
+{
+  "currency": "USD",
+  "updated": "2026-12-08",
+  "source": "https://claude.com/pricing",
+  "models": {
+    "claude-haiku-5-5": {
+      "input_per_mtok": 0.10,
+      "output_per_mtok": 0.50
+    },
+    "claude-sonnet-5-5": {
+      "input_per_mtok": 2.00,
+      "output_per_mtok": 10.00
+    }
+  }
+}
