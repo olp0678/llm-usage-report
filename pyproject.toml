@@ -7,7 +7,10 @@ authors = [
     { name = "Oscar Pachon", email = "54007412+olp0678@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "anthropic>=2.18.0",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 llm-usage-report = "llm_usage_report:main"
